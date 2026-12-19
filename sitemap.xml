@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://damablitz.com/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://damablitz.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://damablitz.com/en/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://damablitz.com/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://damablitz.com/" />
+  </url>
+  <url>
+    <loc>https://damablitz.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://damablitz.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://damablitz.com/en/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://damablitz.com/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://damablitz.com/" />
+  </url>
+  <url>
+    <loc>https://damablitz.com/de/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://damablitz.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://damablitz.com/en/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://damablitz.com/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://damablitz.com/" />
+  </url>
+</urlset>
